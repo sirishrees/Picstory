@@ -1,0 +1,2 @@
+# picstory
+AI Project
